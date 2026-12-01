@@ -1,22 +1,35 @@
 locale = "zh-cn"
 label = "简体中文"
 weight = 4
-title = "Blowfish"
+title = "Githubtang 的博客"
 
 [params]
   displayName = "简体中文"
   isoCode = "zh-cn"
   rtl = false
   dateFormat = "2006-01-02"
-  logo = "img/blowfish_logo_transparent.png"
-  description = "一个强大、轻量级的 Hugo 主题。"
+  description = "记录 Java 开发、项目实践和本地 AI 工具的使用心得。"
+  mainSections = ["article"]
+  defaultAppearance = "light"
 
 [params.author]
-  name = "Blowfish"
+  name = "Githubtang"
   image = "img/blowfish_logo.png"
-  headline = "一个强大、轻量级的 Hugo 主题。"
-  bio = "一个强大、轻量级的 Hugo 主题。"
+  headline = "这是我的技术博客，写写 Java、项目实践和本地 AI。"
   links = [
-    { x-twitter = "https://twitter.com/burufugu" },
-    { github = "https://github.com/nunocoracao/blowfish" },
+    { github = "https://github.com/Githubtang" },
   ]
+
+[params.homepage]
+  homepageImage = "img/author2.png"
+  showRecent = true
+  showMoreLinkDest = "/article/"
+
+[params.article]
+  showDate = true
+
+[params.list]
+  showSummary = true
+
+[params.buymeacoffee]
+  globalWidget = false

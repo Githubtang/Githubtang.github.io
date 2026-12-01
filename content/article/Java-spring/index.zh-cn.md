@@ -1,5 +1,6 @@
 ---
 title: "Spring"
+summary: "从实例化、依赖注入到初始化，梳理 Spring 创建一个 Bean 时会调用哪些方法。"
 description: "修改 hosts 修复"
 date: 2026-01-23
 draft: false

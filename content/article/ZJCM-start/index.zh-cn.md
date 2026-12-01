@@ -1,5 +1,6 @@
 ---
 title: "成功启动 ZJCM 项目"
+summary: "从拉取源码到用 IDEA 打包，记录启动 ZJCM 时遇到的 Gradle 依赖、Java 版本和编译内存问题。"
 description: "记录一次 ZJCM 项目从拉取代码到 IDEA 打包启动的完整过程"
 date: 2026-05-09
 draft: false

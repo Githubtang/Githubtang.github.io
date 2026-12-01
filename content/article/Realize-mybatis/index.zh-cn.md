@@ -1,5 +1,6 @@
 ---
 title: "实现Mybatis"
+summary: "从 UserMapper 接口入手，用 JDK 动态代理和反射模拟 MyBatis 查询。"
 description: "模拟mybatis实现过程"
 date: 2025-03-21
 draft: false

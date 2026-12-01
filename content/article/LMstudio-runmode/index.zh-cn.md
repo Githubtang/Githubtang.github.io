@@ -1,5 +1,6 @@
 ---
 title: "使用 MLstudio 运行大模型服务"
+summary: "用 LM Studio 在本机加载 DeepSeek 模型，并启动可供应用调用的模型服务。"
 description: "本地使用模型：deepseek-r1-distill-llama-8b"
 date: 2025-02-19
 draft: false

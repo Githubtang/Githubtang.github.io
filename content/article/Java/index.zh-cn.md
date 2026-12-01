@@ -1,5 +1,6 @@
 ---
 title: "JAVA基础知识"
+summary: "父类引用指向子类对象时，调用的是哪个方法？用一句话理解 Java 的多态。"
 description: "什么是多态"
 date: 2026-01-23
 draft: false

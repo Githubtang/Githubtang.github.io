@@ -1,5 +1,6 @@
 ---
 title: "Git 不能提交到 Github"
+summary: "一次 git push 连接失败的排查记录：从终端报错查到域名解析，再验证 GitHub 连接。"
 description: "修改 hosts 修复"
 date: 2025-02-25
 draft: false
